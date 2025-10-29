@@ -1,0 +1,140 @@
+/* --------------------------
+   GLOBAL STYLES
+--------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Figtree", sans-serif;
+}
+
+body {
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* --------------------------
+   CARD STYLES
+--------------------------- */
+.container {
+  background-color: white;
+  border: 1px solid hsl(0, 0%, 7%);
+  border-radius: 1rem;
+  box-shadow: 8px 8px 0px hsl(0, 0%, 7%);
+  max-width: 350px;
+  width: 100%;
+  padding: 1.5rem;
+  transition: transform 0.2s ease-in-out;
+}
+
+.container:hover {
+  transform: translateY(-4px);
+}
+
+/* Image */
+.container img {
+  width: 100%;
+  border-radius: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Tag */
+.container h2 {
+  display: inline-block;
+  background-color: hsl(47, 88%, 63%);
+  font-size: 0.9rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+/* Date */
+.container p:first-of-type {
+  font-size: 0.9rem;
+  color: hsl(0, 0%, 7%);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+/* Title */
+.container h1 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: hsl(0, 0%, 7%);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.container h1:hover {
+  color: hsl(47, 88%, 63%);
+}
+
+/* Description */
+.container .card {
+  color: hsl(0, 0%, 42%);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+/* Author section */
+.container ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.container ul li img {
+  width: 50px;
+  border-radius: 1rem;
+}
+
+.container ul li {
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+/* --------------------------
+   ATTRIBUTION
+--------------------------- */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+.attribution a:hover {
+  text-decoration: underline;
+}
+
+/* --------------------------
+   RESPONSIVE DESIGN
+--------------------------- */
+@media (max-width: 400px) {
+  .container {
+    padding: 1rem;
+    box-shadow: 5px 5px 0px hsl(0, 0%, 7%);
+  }
+
+  .container h1 {
+    font-size: 1.2rem;
+  }
+
+  .container .card {
+    font-size: 0.9rem;
+  }
+}
