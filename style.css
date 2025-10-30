@@ -94,15 +94,7 @@ ul {
     list-style-type: none;
 }
 
-.container ul li img {
-  width: 50px;
-  border-radius: 1rem;
-}
 
-.container ul li {
-  font-weight: 800;
-  font-size: 0.95rem;
-}
 
 /* --------------------------
    ATTRIBUTION
@@ -137,4 +129,22 @@ ul {
   .container .card {
     font-size: 0.9rem;
   }
+  }
+
+  /* Author section styles */
+  .author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.author img {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.author p {
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: hsl(0, 0%, 7%);
 }
